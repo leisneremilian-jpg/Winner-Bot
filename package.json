@@ -1,0 +1,15 @@
+{
+  "name": "winner-bot",
+  "version": "1.0.0",
+  "description": "Discord Bot mit /winner Command - postet ein Winner-Ergebnis als Embed",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "deploy": "node deploy-commands.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
